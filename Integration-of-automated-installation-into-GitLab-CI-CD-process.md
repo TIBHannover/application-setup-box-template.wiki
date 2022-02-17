@@ -48,7 +48,7 @@ In general you need a private GitLab instance that can reach the system to be in
 
 ## Create inventories
 
-* Create the inventory-file for your target host in the GitLab-config-repo, for example _inventory_TEST.yml_
+* Create the inventory-file for your target host in the GitLab-config-repo, for example _inventory_TEST.yml_ (see also example in your box -> doc/gitlab-config-example)
     * Have a look at the available ansible groups and variables under "ansible/group_vars" of your box thoroughly.
     * Set the ansible connection variables and group-variables thoroughly for each group
     * If you adjust the filenames of your inventory-files, please assure to also adjust the filenames in `.gitlab-ci.yml`
@@ -69,7 +69,7 @@ all:
 
 ## Prepare installation in GitLab Docker-Containers
 
-* Create the local _prerequisites.yml_ playbook in your GitLab-config-repo
+* Create the local _prerequisites.yml_ playbook in your GitLab-config-repo (see also example in your box -> doc/gitlab-config-example)
     * There you can execute all tasks needed for the actual installation - for example cloning the box and loading ansible roles from the Ansible-Galaxy.
 ```
 ---
@@ -90,7 +90,7 @@ all:
 
 ## Configure GitLab-CI
 
-* Create the _.gitlab-ci.yml_ file in your GitLab-config-repo
+* Create the _.gitlab-ci.yml_ file in your GitLab-config-repo (see also example in your box -> doc/gitlab-config-example)
 ```
 stages:
   - deploy
