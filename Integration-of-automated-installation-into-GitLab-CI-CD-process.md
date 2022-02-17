@@ -113,6 +113,7 @@ stages:
 Test Update:
   variables:
     INVENTORY_FILE: inventory_TEST.yml
+    PLAYBOOK: box/ansible/playbook.yml
   extends: .deploy_job
   only:
     - master
