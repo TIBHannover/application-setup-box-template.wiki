@@ -43,7 +43,7 @@ In general you need a private GitLab instance that can reach the system to be in
       ```
     * **SSH_KNOWN_HOSTS** - append the known host information of all target hosts here; mask variable: no; protect variable: no
       ```bash
-      echo "Set GitLab-CI Variable 'SSH_KNOWN_HOSTS' to:" && ssh-keygen -H -F YOUR-HOSTNAME
+      echo "Set GitLab-CI Variable 'SSH_KNOWN_HOSTS' to:" && ssh-keyscan -H -t ecdsa-sha2-nistp256 YOUR-HOSTNAME
       ```
 
 ## Create inventories
