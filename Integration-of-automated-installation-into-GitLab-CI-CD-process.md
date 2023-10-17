@@ -21,7 +21,7 @@ In general you need a private GitLab instance that can reach the system to be in
 
 * Create SSH-key that can be used by the GitLab-CI
   ```bash
-  ssh-keygen -t rsa -b 2048 -N '' -f gitlab-ci
+  ssh-keygen -t ed25519 -a 100 -N '' -f gitlab-ci
   ```
 * Add the public-key to the end of the `~/.ssh/authorized_keys` file of your work-user on your target host
   ```bash
